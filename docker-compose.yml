@@ -1,0 +1,19 @@
+services:
+  dataguard-ai:
+    build: .
+    container_name: dataguard-ai
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - BACKEND_PORT=8000
+      - DATAGUARD_DATABASE_URL=sqlite:////app/storage/dataguard.db
+      - DATAGUARD_STORAGE_DIR=/app/storage
+      - DATAGUARD_MAX_UPLOAD_MB=50
+    volumes:
+      - dataguard_storage:/app/storage
+    restart: unless-stopped
+
+volumes:
+  dataguard_storage:

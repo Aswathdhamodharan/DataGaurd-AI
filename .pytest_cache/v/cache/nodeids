@@ -1,0 +1,6 @@
+[
+  "backend/tests/test_dataguard.py::test_excel_upload_and_end_to_end_pipeline",
+  "backend/tests/test_dataguard.py::test_file_validation_errors",
+  "backend/tests/test_dataguard.py::test_health_and_sample_seeding",
+  "backend/tests/test_dataguard.py::test_small_dataset_and_missing_target"
+]

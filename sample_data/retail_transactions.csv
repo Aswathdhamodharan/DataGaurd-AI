@@ -1,0 +1,621 @@
+transaction_id,customer_age,order_amount,quantity,discount_pct,shipping_days,payment_method,product_category,region,order_date,high_risk_transaction
+TX-50000,36.0,27.45,3.0,0,11.0,Debit Card,Electronics,Asia Pacific,2025-03-01,0
+TX-50001,71.0,243.59,8.0,0,8.0,PayPal,Beauty,Latin America,2025-03-01,0
+TX-50002,58.0,623.99,3.0,5,4.0,Debit Card,Beauty,Asia Pacific,2025-03-01,1
+TX-50003,39.0,122.1,2.0,10,9.0,Debit Card,Electronics,Europe,2025-03-02,0
+TX-50004,26.0,498.11,4.0,0,7.0,Bank Transfer,Electronics,North America,2025-03-02,0
+TX-50005,62.0,281.08,5.0,10,3.0,PayPal,Home & Kitchen,North America,2025-03-02,0
+TX-50006,41.0,133.38,3.0,0,11.0,Gift Card,Apparel,Asia Pacific,2025-03-03,0
+TX-50007,52.0,176.04,4.0,40,7.0,PayPal,Electronics,Latin America,2025-03-03,1
+TX-50008,53.0,199.9,7.0,25,11.0,Credit Card,Beauty,Europe,2025-03-03,1
+TX-50009,35.0,378.32,6.0,5,8.0,Bank Transfer,Electronics,Asia Pacific,2025-03-04,0
+TX-50010,39.0,181.49,8.0,0,1.0,Gift Card,Sports,North America,2025-03-04,0
+TX-50011,70.0,117.76,3.0,5,3.0,Bank Transfer,Electronics,Latin America,2025-03-04,0
+TX-50012,62.0,1869.5,5.0,40,7.0,Credit Card,Sports,North America,2025-03-05,1
+TX-50013,67.0,378.76,7.0,10,8.0,PayPal,Home & Kitchen,North America,2025-03-05,0
+TX-50014,26.0,81.97,3.0,15,9.0,Gift Card,Apparel,Latin America,2025-03-05,0
+TX-50015,39.0,80.41,-3.0,10,10.0,Bank Transfer,Beauty,Europe,2025-03-06,0
+TX-50016,23.0,258.41,5.0,40,6.0,PayPal,Electronics,North America,2025-03-06,1
+TX-50017,73.0,126.93,4.0,0,9.0,Debit Card,Apparel,Latin America,2025-03-06,0
+TX-50018,56.0,122.38,7.0,25,10.0,PayPal,Electronics,North America,2025-03-07,0
+TX-50019,31.0,170.1,5.0,0,2.0,Bank Transfer,Home & Kitchen,Latin America,2025-03-07,0
+TX-50020,64.0,139.96,5.0,0,2.0,Debit Card,Beauty,Asia Pacific,2025-03-07,0
+TX-50021,64.0,197.53,5.0,0,10.0,Gift Card,Apparel,North America,2025-03-08,1
+TX-50022,36.0,49.85,1.0,0,4.0,Debit Card,Home & Kitchen,Asia Pacific,2025-03-08,0
+TX-50023,57.0,140.0,3.0,15,8.0,Credit Card,Home & Kitchen,Latin America,2025-03-08,0
+TX-50024,24.0,19.75,1.0,10,9.0,Gift Card,Electronics,Europe,2025-03-09,0
+TX-50025,45.0,164.49,3.0,5,3.0,Debit Card,Beauty,Europe,2025-03-09,0
+TX-50026,50.0,202.65,4.0,15,7.0,Debit Card,Sports,Europe,2025-03-09,0
+TX-50027,20.0,13.58,1.0,0,2.0,Credit Card,Beauty,Latin America,2025-03-10,0
+TX-50028,61.0,381.97,8.0,5,4.0,Credit Card,Home & Kitchen,Latin America,2025-03-10,0
+TX-50029,69.0,142.94,4.0,5,1.0,Bank Transfer,Sports,Latin America,2025-03-10,0
+TX-50030,58.0,197.47,4.0,5,8.0,Debit Card,Electronics,Asia Pacific,2025-03-11,0
+TX-50031,51.0,87.64,5.0,0,10.0,Debit Card,Apparel,Latin America,2025-03-11,0
+TX-50032,73.0,179.82,6.0,10,3.0,Gift Card,Apparel,Latin America,2025-03-11,0
+TX-50033,40.0,158.46,5.0,0,11.0,Gift Card,Electronics,Latin America,2025-03-12,1
+TX-50034,42.0,94.29,6.0,0,8.0,Bank Transfer,Apparel,Europe,2025-03-12,0
+TX-50035,38.0,428.08,8.0,0,,Debit Card,Sports,Asia Pacific,2025-03-12,0
+TX-50036,44.0,30.24,1.0,0,4.0,Credit Card,Beauty,Asia Pacific,2025-03-13,0
+TX-50037,55.0,440.57,9.0,10,5.0,Gift Card,Electronics,Asia Pacific,2025-03-13,1
+TX-50038,46.0,92.14,5.0,5,4.0,PayPal,Electronics,Europe,2025-03-13,0
+TX-50039,38.0,27.88,2.0,25,8.0,PayPal,Sports,North America,2025-03-14,0
+TX-50040,53.0,65.99,4.0,5,,Gift Card,Beauty,Latin America,2025-03-14,0
+TX-50041,47.0,24.11,3.0,0,3.0,PayPal,Apparel,Asia Pacific,2025-03-14,0
+TX-50042,22.0,107.88,5.0,25,11.0,Debit Card,Sports,Europe,2025-03-15,1
+TX-50043,39.0,245.32,5.0,0,7.0,Bank Transfer,Electronics,Latin America,2025-03-15,0
+TX-50044,38.0,931.65,9.0,0,10.0,Bank Transfer,Beauty,Asia Pacific,2025-03-15,1
+TX-50045,22.0,170.9,2.0,15,1.0,Gift Card,Electronics,Europe,2025-03-16,0
+TX-50046,20.0,284.58,3.0,0,4.0,PayPal,Electronics,North America,2025-03-16,0
+TX-50047,33.0,378.15,4.0,40,3.0,Credit Card,Beauty,Europe,2025-03-16,1
+TX-50048,32.0,1548.4,9.0,0,4.0,Credit Card,Electronics,Europe,2025-03-17,1
+TX-50049,66.0,43.47,1.0,0,6.0,Credit Card,Beauty,Asia Pacific,2025-03-17,0
+TX-50050,69.0,370.51,5.0,0,2.0,Bank Transfer,Apparel,Europe,2025-03-17,0
+TX-50051,64.0,180.78,3.0,10,7.0,Bank Transfer,Sports,Europe,not-a-date,0
+TX-50052,45.0,30.54,5.0,15,8.0,PayPal,Apparel,Asia Pacific,2025-03-18,0
+TX-50053,,341.08,8.0,0,11.0,Bank Transfer,Home & Kitchen,Asia Pacific,2025-03-18,0
+TX-50054,56.0,278.05,7.0,0,5.0,Gift Card,Home & Kitchen,North America,2025-03-19,0
+TX-50055,45.0,400.24,8.0,10,,Bank Transfer,Beauty,Latin America,2025-03-19,0
+TX-50056,42.0,132.11,5.0,10,6.0,Debit Card,Beauty,Europe,2025-03-19,0
+TX-50057,73.0,90.06,4.0,5,9.0,PayPal,Beauty,North America,2025-03-20,0
+TX-50058,44.0,26.39,1.0,10,3.0,Bank Transfer,Beauty,Asia Pacific,2025-03-20,0
+TX-50059,66.0,511.7,8.0,5,7.0,Bank Transfer,Apparel,Latin America,2025-03-20,1
+TX-50060,,316.5,6.0,0,3.0,PayPal,Home & Kitchen,Europe,2025-03-21,0
+TX-50061,32.0,327.05,3.0,0,5.0,Credit Card,Home & Kitchen,Europe,2025-03-21,0
+TX-50062,,15.39,1.0,5,2.0,Debit Card,Electronics,Europe,2025-03-21,0
+TX-50063,50.0,422.98,5.0,0,3.0,PayPal,Beauty,Europe,2025-03-22,0
+TX-50064,,1324.62,9.0,0,4.0,Debit Card,Sports,Latin America,2025-03-22,1
+TX-50065,72.0,98.83,5.0,5,2.0,Bank Transfer,Sports,North America,2025-03-22,0
+TX-50066,24.0,119.83,3.0,40,3.0,PayPal,Beauty,Europe,2025-03-23,0
+TX-50067,62.0,24.13,2.0,5,8.0,PayPal,Electronics,Europe,2025-03-23,0
+TX-50068,31.0,45.98,9.0,0,10.0,Gift Card,Home & Kitchen,North America,2025-03-23,0
+TX-50069,39.0,42.02,3.0,5,4.0,Credit Card,Beauty,Latin America,2025-03-24,0
+TX-50070,65.0,189.51,5.0,5,3.0,Gift Card,Apparel,Asia Pacific,2025-03-24,0
+TX-50071,45.0,171.55,4.0,10,5.0,PayPal,Beauty,Europe,2025-03-24,0
+TX-50072,29.0,221.79,8.0,10,10.0,PayPal,Sports,Europe,2025-03-25,0
+TX-50073,,58.11,1.0,0,7.0,PayPal,Electronics,North America,2025-03-25,0
+TX-50074,61.0,235.91,5.0,15,11.0,Credit Card,Electronics,Asia Pacific,2025-03-25,0
+TX-50075,69.0,427.77,3.0,5,2.0,Bank Transfer,Home & Kitchen,Europe,2025-03-26,0
+TX-50076,24.0,26.38,2.0,0,5.0,PayPal,Beauty,Asia Pacific,2025-03-26,0
+TX-50077,59.0,57.99,3.0,5,7.0,Gift Card,Beauty,Asia Pacific,2025-03-26,0
+TX-50078,63.0,213.88,9.0,0,1.0,PayPal,Electronics,North America,2025-03-27,0
+TX-50079,41.0,113.99,5.0,10,4.0,PayPal,Beauty,North America,2025-03-27,0
+TX-50080,31.0,154.9,6.0,10,11.0,Bank Transfer,Electronics,Europe,2025-03-27,0
+TX-50081,44.0,1621.22,8.0,10,6.0,Debit Card,Home & Kitchen,Europe,2025-03-28,1
+TX-50082,28.0,140.14,5.0,0,10.0,Debit Card,Sports,Latin America,2025-03-28,0
+TX-50083,24.0,349.76,6.0,0,5.0,,Sports,Europe,2025-03-28,0
+TX-50084,33.0,117.06,9.0,0,3.0,Bank Transfer,Electronics,Latin America,2025-03-29,0
+TX-50085,46.0,65.71,3.0,0,5.0,Credit Card,Sports,North America,2025-03-29,0
+TX-50086,55.0,404.63,6.0,5,7.0,Gift Card,Apparel,Europe,2025-03-29,1
+TX-50087,31.0,374.47,5.0,0,4.0,Bank Transfer,Home & Kitchen,Europe,2025-03-30,0
+TX-50088,34.0,45.27,4.0,15,6.0,PayPal,Beauty,Asia Pacific,2025-03-30,0
+TX-50089,24.0,334.15,2.0,0,5.0,Debit Card,Home & Kitchen,North America,2025-03-30,0
+TX-50090,46.0,99.32,2.0,0,,Gift Card,Beauty,Asia Pacific,2025-03-31,0
+TX-50091,24.0,125.39,6.0,0,6.0,Gift Card,Apparel,Latin America,2025-03-31,0
+TX-50092,36.0,205.49,4.0,0,4.0,PayPal,Electronics,North America,2025-03-31,0
+TX-50093,31.0,137.63,6.0,0,7.0,Debit Card,Beauty,Europe,2025-04-01,0
+TX-50094,19.0,101.46,8.0,0,1.0,Credit Card,Home & Kitchen,Latin America,2025-04-01,0
+TX-50095,58.0,125.8,3.0,0,4.0,PayPal,electronics ,Europe,2025-04-01,0
+TX-50096,20.0,133.9,2.0,0,11.0,Credit Card,Sports,Latin America,2025-04-02,0
+TX-50097,29.0,719.42,9.0,15,10.0,Gift Card,Sports,North America,2025-04-02,1
+TX-50098,40.0,54.19,5.0,10,7.0,Credit Card,Electronics,Europe,2025-04-02,0
+TX-50099,50.0,109.33,6.0,5,11.0,PayPal,Sports,Latin America,2025-04-03,0
+TX-50100,74.0,190.09,6.0,10,1.0,Credit Card,Sports,Asia Pacific,2025-04-03,0
+TX-50101,52.0,473.33,6.0,10,4.0,PayPal,Beauty,North America,2025-04-03,0
+TX-50102,36.0,379.92,4.0,5,1.0,Credit Card,Apparel,Asia Pacific,2025-04-04,0
+TX-50103,73.0,136.1,5.0,0,1.0,Credit Card,Apparel,Asia Pacific,2025-04-04,0
+TX-50104,60.0,60.11,4.0,5,10.0,Debit Card,Apparel,Asia Pacific,2025-04-04,0
+TX-50105,44.0,110.52,2.0,5,10.0,Gift Card,Beauty,Europe,2025-04-05,1
+TX-50106,41.0,25.71,1.0,15,10.0,PayPal,Home & Kitchen,Europe,2025-04-05,0
+TX-50107,62.0,399.08,8.0,15,1.0,Bank Transfer,Apparel,Europe,2025-04-05,0
+TX-50108,21.0,632.56,8.0,10,8.0,Bank Transfer,Beauty,North America,2025-04-06,1
+TX-50109,20.0,57.33,1.0,5,7.0,Debit Card,Beauty,Asia Pacific,2025-04-06,0
+TX-50110,20.0,17.47,1.0,0,6.0,Bank Transfer,Electronics,Asia Pacific,2025-04-06,0
+TX-50111,55.0,133.34,9.0,25,4.0,Gift Card,Home & Kitchen,Europe,2025-04-07,1
+TX-50112,42.0,48.61,4.0,5,9.0,PayPal,Electronics,Latin America,2025-04-07,0
+TX-50113,73.0,568.84,9.0,40,4.0,PayPal,Beauty,Asia Pacific,2025-04-07,1
+TX-50114,54.0,83.98,1.0,0,7.0,PayPal,Beauty,Europe,2025-04-08,0
+TX-50115,21.0,68.16,4.0,0,11.0,Debit Card,Sports,Latin America,2025-04-08,0
+TX-50116,70.0,73.57,3.0,10,2.0,Debit Card,Electronics,Europe,2025-04-08,0
+TX-50117,69.0,72.54,4.0,0,4.0,Gift Card,Home & Kitchen,Europe,2025-04-09,0
+TX-50118,33.0,260.11,8.0,40,4.0,Debit Card,Electronics,Asia Pacific,2025-04-09,1
+TX-50119,27.0,76.92,4.0,0,3.0,Debit Card,Sports,Latin America,2025-04-09,0
+TX-50120,25.0,172.54,9.0,15,7.0,Debit Card,Home & Kitchen,Latin America,2025-04-10,0
+TX-50121,56.0,721.51,8.0,15,7.0,Bank Transfer,Apparel,Asia Pacific,2025-04-10,1
+TX-50122,23.0,70.39,1.0,10,6.0,PayPal,Electronics,Asia Pacific,2025-04-10,0
+TX-50123,20.0,328.98,9.0,5,10.0,PayPal,Home & Kitchen,Latin America,2025-04-11,0
+TX-50124,37.0,247.22,3.0,10,3.0,Bank Transfer,Home & Kitchen,Asia Pacific,2025-04-11,0
+TX-50125,22.0,45.94,2.0,25,8.0,Credit Card,Apparel,North America,2025-04-11,0
+TX-50126,30.0,350.5,7.0,25,1.0,Debit Card,Sports,Latin America,2025-04-12,0
+TX-50127,26.0,71.23,4.0,5,,Gift Card,Apparel,North America,2025-04-12,0
+TX-50128,68.0,81.66,4.0,0,3.0,Credit Card,Beauty,Latin America,2025-04-12,0
+TX-50129,69.0,433.34,6.0,15,4.0,PayPal,Sports,Latin America,2025-04-13,0
+TX-50130,28.0,130.99,9.0,0,8.0,Credit Card,Sports,Asia Pacific,2025-04-13,0
+TX-50131,62.0,25.89,1.0,5,7.0,Bank Transfer,Beauty,Latin America,2025-04-13,0
+TX-50132,23.0,29.65,2.0,0,9.0,Gift Card,Home & Kitchen,Latin America,2025-04-14,0
+TX-50133,56.0,69.64,5.0,0,5.0,,Electronics,Europe,2025-04-14,0
+TX-50134,70.0,69.99,2.0,0,8.0,Debit Card,Apparel,Europe,2025-04-14,0
+TX-50135,55.0,289.73,8.0,10,8.0,PayPal,Sports,Asia Pacific,2025-04-15,0
+TX-50136,31.0,79.5,7.0,5,6.0,Bank Transfer,Electronics,Latin America,2025-04-15,0
+TX-50137,35.0,1005.62,6.0,0,7.0,Gift Card,Apparel,Europe,2025-04-15,1
+TX-50138,69.0,733.02,7.0,15,8.0,PayPal,Apparel,North America,2025-04-16,1
+TX-50139,48.0,140.07,8.0,15,9.0,Gift Card,Home & Kitchen,North America,2025-04-16,1
+TX-50140,22.0,413.53,9.0,10,7.0,Debit Card,Electronics,North America,2025-04-16,0
+TX-50141,45.0,114.05,3.0,5,5.0,Bank Transfer,Apparel,Europe,2025-04-17,0
+TX-50142,47.0,21.28,1.0,25,2.0,Gift Card,Electronics,North America,2025-04-17,0
+TX-50143,72.0,13.11,1.0,0,4.0,Debit Card,Electronics,Latin America,2025-04-17,0
+TX-50144,68.0,-125.5,1.0,10,5.0,Debit Card,Electronics,North America,2025-04-18,0
+TX-50145,44.0,207.07,7.0,10,9.0,Gift Card,Apparel,Europe,2025-04-18,1
+TX-50146,34.0,162.61,2.0,5,3.0,Credit Card,Sports,Latin America,2025-04-18,0
+TX-50147,60.0,113.83,3.0,0,7.0,Debit Card,Apparel,Europe,2025-04-19,0
+TX-50148,69.0,144.84,9.0,0,1.0,PayPal,Sports,North America,2025-04-19,0
+TX-50149,39.0,142.92,7.0,0,9.0,Gift Card,Apparel,Latin America,2025-04-19,0
+TX-50150,26.0,133.0,4.0,5,3.0,Bank Transfer,Apparel,Latin America,2025-04-20,0
+TX-50151,70.0,412.51,6.0,10,,Credit Card,Electronics,North America,2025-04-20,0
+TX-50152,31.0,57.44,4.0,5,7.0,Credit Card,Apparel,Latin America,2025-04-20,0
+TX-50153,66.0,286.07,7.0,40,6.0,Credit Card,Apparel,Europe,2025-04-21,1
+TX-50154,72.0,264.67,3.0,0,7.0,PayPal,Home & Kitchen,North America,2025-04-21,0
+TX-50155,74.0,82.35,7.0,5,,Credit Card,Apparel,North America,2025-04-21,0
+TX-50156,62.0,192.18,2.0,0,9.0,Debit Card,Sports,Latin America,2025-04-22,0
+TX-50157,31.0,68.33,3.0,25,8.0,Bank Transfer,Apparel,Europe,2025-04-22,0
+TX-50158,37.0,65.65,2.0,0,10.0,Gift Card,Electronics,Latin America,2025-04-22,1
+TX-50159,67.0,92.66,4.0,0,2.0,PayPal,Apparel,Europe,2025-04-23,0
+TX-50160,37.0,314.14,7.0,15,,Credit Card,Apparel,Latin America,2025-04-23,0
+TX-50161,,346.3,7.0,25,7.0,Debit Card,Sports,Europe,2025-04-23,0
+TX-50162,55.0,50.67,1.0,40,11.0,Credit Card,Beauty,North America,2025-04-24,1
+TX-50163,47.0,1869.71,7.0,5,4.0,Credit Card,Electronics,Latin America,2025-04-24,1
+TX-50164,66.0,39.25,7.0,0,10.0,Debit Card,Apparel,Europe,2025-04-24,0
+TX-50165,49.0,190.68,8.0,25,6.0,Debit Card,Apparel,Europe,2025-04-25,0
+TX-50166,53.0,65.88,5.0,10,6.0,PayPal,Apparel,North America,2025-04-25,0
+TX-50167,24.0,29.61,1.0,25,,Credit Card,Apparel,North America,2025-04-25,0
+TX-50168,,41.27,2.0,0,3.0,PayPal,Home & Kitchen,North America,2025-04-26,0
+TX-50169,68.0,257.85,9.0,15,7.0,PayPal,Sports,Asia Pacific,2025-04-26,0
+TX-50170,43.0,101.94,3.0,15,1.0,Bank Transfer,Beauty,Europe,2025-04-26,0
+TX-50171,52.0,22.55,1.0,40,7.0,Credit Card,Home & Kitchen,Latin America,2025-04-27,0
+TX-50172,35.0,68.5,1.0,0,11.0,Credit Card,Apparel,North America,2025-04-27,0
+TX-50173,24.0,83.16,7.0,5,6.0,Credit Card,Electronics,Latin America,2025-04-27,0
+TX-50174,41.0,189.82,8.0,10,3.0,PayPal,Beauty,North America,2025-04-28,0
+TX-50175,60.0,142.49,4.0,0,8.0,Debit Card,Beauty,North America,2025-04-28,0
+TX-50176,37.0,569.88,6.0,10,9.0,Gift Card,Sports,Latin America,2025-04-28,1
+TX-50177,25.0,118.62,9.0,25,3.0,Bank Transfer,Electronics,North America,2025-04-29,0
+TX-50178,34.0,99.71,7.0,5,4.0,PayPal,Beauty,Europe,2025-04-29,0
+TX-50179,40.0,360.85,7.0,5,3.0,Debit Card,Electronics,North America,2025-04-29,0
+TX-50180,45.0,186.45,5.0,0,5.0,Credit Card,Electronics,Asia Pacific,2025-04-30,0
+TX-50181,56.0,74.42,6.0,0,5.0,Gift Card,Beauty,North America,2025-04-30,0
+TX-50182,25.0,81.79,1.0,0,3.0,Bank Transfer,Beauty,Latin America,2025-04-30,0
+TX-50183,45.0,42.63,1.0,0,5.0,Credit Card,Beauty,Europe,2025-05-01,0
+TX-50184,61.0,194.83,7.0,15,6.0,PayPal,Apparel,North America,2025-05-01,0
+TX-50185,22.0,111.19,4.0,15,11.0,Credit Card,Sports,Europe,2025-05-01,0
+TX-50186,70.0,343.18,9.0,0,8.0,Gift Card,Apparel,Latin America,2025-05-02,1
+TX-50187,53.0,217.79,8.0,0,4.0,Bank Transfer,Sports,Asia Pacific,2025-05-02,0
+TX-50188,47.0,135.0,3.0,40,2.0,Credit Card,Beauty,EUROPE,2025-05-02,1
+TX-50189,39.0,135.59,3.0,5,11.0,Credit Card,Sports,North America,2025-05-03,0
+TX-50190,44.0,64.29,4.0,5,4.0,Gift Card,Electronics,Europe,2025-05-03,0
+TX-50191,40.0,11.48,1.0,15,9.0,Bank Transfer,Electronics,North America,2025-05-03,0
+TX-50192,57.0,1014.34,9.0,15,7.0,PayPal,Electronics,North America,2025-05-04,1
+TX-50193,28.0,72.63,3.0,5,7.0,PayPal,Beauty,Asia Pacific,2025-05-04,0
+TX-50194,59.0,744.07,6.0,15,9.0,Gift Card,Apparel,North America,2025-05-04,1
+TX-50195,29.0,278.38,7.0,0,10.0,PayPal,Electronics,Latin America,2025-05-05,0
+TX-50196,71.0,10.39,2.0,0,3.0,Debit Card,Electronics,Asia Pacific,2025-05-05,0
+TX-50197,74.0,174.41,4.0,0,4.0,Debit Card,Sports,Europe,2025-05-05,0
+TX-50198,29.0,38.14,2.0,25,2.0,Debit Card,Apparel,Asia Pacific,2025-05-06,0
+TX-50199,52.0,14.14,2.0,0,1.0,PayPal,Beauty,North America,2025-05-06,0
+TX-50200,66.0,106.06,3.0,15,4.0,PayPal,Beauty,North America,2025-05-06,0
+TX-50201,51.0,79.52,5.0,5,3.0,PayPal,Sports,Europe,2025-05-07,0
+TX-50202,53.0,274.06,9.0,0,8.0,,Home & Kitchen,North America,2025-05-07,0
+TX-50203,62.0,727.19,9.0,0,1.0,PayPal,Beauty,Asia Pacific,2025-05-07,0
+TX-50204,21.0,497.67,8.0,25,6.0,PayPal,Electronics,Europe,2025-05-08,1
+TX-50205,40.0,73.5,2.0,15,3.0,Credit Card,Electronics,Europe,2025-05-08,0
+TX-50206,21.0,37.47,1.0,10,2.0,Debit Card,Apparel,Asia Pacific,2025-05-08,0
+TX-50207,27.0,337.58,9.0,15,6.0,Credit Card,Beauty,Latin America,2025-05-09,1
+TX-50208,49.0,130.77,6.0,15,6.0,Gift Card,Beauty,Asia Pacific,2025-05-09,0
+TX-50209,53.0,135.61,8.0,0,3.0,Gift Card,Home & Kitchen,Asia Pacific,2025-05-09,0
+TX-50210,68.0,50.41,2.0,0,3.0,Credit Card,Sports,Asia Pacific,2025-05-10,0
+TX-50211,41.0,115.39,3.0,0,3.0,Credit Card,Home & Kitchen,Asia Pacific,2025-05-10,0
+TX-50212,64.0,58.41,3.0,0,1.0,Gift Card,Electronics,Europe,2025-05-10,0
+TX-50213,41.0,260.36,9.0,5,8.0,Bank Transfer,Electronics,Europe,2025-05-11,0
+TX-50214,22.0,173.95,5.0,0,8.0,PayPal,Sports,North America,2025-05-11,0
+TX-50215,,52.65,3.0,10,1.0,PayPal,Apparel,Latin America,2025-05-11,0
+TX-50216,66.0,145.39,2.0,5,11.0,Gift Card,Sports,Europe,2025-05-12,0
+TX-50217,42.0,343.39,4.0,15,3.0,Debit Card,Electronics,Europe,2025-05-12,0
+TX-50218,31.0,273.57,7.0,0,10.0,Bank Transfer,Home & Kitchen,Europe,2025-05-12,0
+TX-50219,21.0,104.17,6.0,15,1.0,Debit Card,Apparel,North America,2025-05-13,0
+TX-50220,31.0,8.45,1.0,5,11.0,Gift Card,Electronics,Asia Pacific,2025-05-13,0
+TX-50221,69.0,33.77,6.0,0,5.0,Credit Card,Sports,Asia Pacific,2025-05-13,0
+TX-50222,27.0,78.86,1.0,10,10.0,PayPal,Electronics,Europe,2025-05-14,0
+TX-50223,39.0,79.11,2.0,5,11.0,PayPal,Electronics,Asia Pacific,2025-05-14,0
+TX-50224,35.0,66.83,3.0,40,7.0,Bank Transfer,Apparel,North America,2025-05-14,0
+TX-50225,59.0,105.27,9.0,15,,Credit Card,Apparel,Asia Pacific,2025-05-15,0
+TX-50226,41.0,30.03,1.0,10,5.0,Debit Card,Electronics,Asia Pacific,2025-05-15,0
+TX-50227,51.0,133.0,2.0,0,4.0,,Beauty,Latin America,2025-05-15,0
+TX-50228,22.0,341.1,8.0,25,10.0,Debit Card,Beauty,Latin America,2025-05-16,1
+TX-50229,43.0,32.27,2.0,0,2.0,Bank Transfer,Electronics,Latin America,2025-05-16,0
+TX-50230,49.0,2079.66,7.0,5,5.0,Gift Card,Home & Kitchen,North America,2025-05-16,1
+TX-50231,37.0,398.58,8.0,25,11.0,Gift Card,Electronics,North America,2025-05-17,1
+TX-50232,55.0,82.55,6.0,0,2.0,Credit Card,Electronics,North America,2025-05-17,0
+TX-50233,20.0,90.02,2.0,5,1.0,Bank Transfer,Beauty,Asia Pacific,2025-05-17,0
+TX-50234,23.0,319.69,7.0,15,6.0,Debit Card,Electronics,North America,2025-05-18,0
+TX-50235,55.0,346.92,6.0,0,6.0,PayPal,Electronics,Asia Pacific,2025-05-18,0
+TX-50236,53.0,44.58,1.0,0,8.0,Gift Card,Apparel,Latin America,2025-05-18,0
+TX-50237,24.0,56.39,4.0,10,9.0,Bank Transfer,Electronics,North America,2025-05-19,0
+TX-50238,51.0,135.81,3.0,0,8.0,Bank Transfer,Sports,North America,2025-05-19,0
+TX-50239,,134.95,7.0,10,10.0,Bank Transfer,Apparel,Latin America,2025-05-19,0
+TX-50240,46.0,189.62,5.0,0,,Debit Card,Sports,Asia Pacific,2025-05-20,0
+TX-50241,72.0,66.69,2.0,10,2.0,Gift Card,Sports,North America,2025-05-20,0
+TX-50242,29.0,447.68,8.0,5,3.0,Gift Card,Apparel,Latin America,2025-05-20,0
+TX-50243,40.0,204.23,5.0,0,11.0,Gift Card,Home & Kitchen,Europe,2025-05-21,1
+TX-50244,63.0,164.51,6.0,5,4.0,Bank Transfer,Apparel,Latin America,2025-05-21,0
+TX-50245,39.0,1855.28,8.0,5,8.0,Credit Card,Sports,Latin America,2025-05-21,1
+TX-50246,64.0,82.1,3.0,0,,Gift Card,Home & Kitchen,Latin America,2025-05-22,0
+TX-50247,57.0,241.58,9.0,15,1.0,Bank Transfer,Sports,Europe,2025-05-22,0
+TX-50248,48.0,145.29,3.0,10,3.0,Gift Card,Home & Kitchen,North America,2025-05-22,0
+TX-50249,34.0,346.84,7.0,10,11.0,Gift Card,Sports,Latin America,2025-05-23,1
+TX-50250,63.0,566.97,8.0,0,7.0,Debit Card,Home & Kitchen,Latin America,2025-05-23,0
+TX-50251,39.0,74.14,6.0,0,9.0,Bank Transfer,Home & Kitchen,North America,2025-05-23,0
+TX-50252,70.0,140.38,6.0,0,1.0,Gift Card,Home & Kitchen,Asia Pacific,2025-05-24,0
+TX-50253,36.0,617.84,8.0,10,5.0,Bank Transfer,Beauty,Asia Pacific,2025-05-24,1
+TX-50254,24.0,339.83,8.0,0,9.0,Bank Transfer,Home & Kitchen,North America,2025-05-24,0
+TX-50255,57.0,172.06,4.0,0,8.0,Credit Card,Apparel,North America,2025-05-25,0
+TX-50256,40.0,12.57,1.0,0,8.0,Debit Card,Beauty,Europe,2025-05-25,0
+TX-50257,23.0,49.78,4.0,5,5.0,Gift Card,Apparel,Europe,2025-05-25,0
+TX-50258,,153.58,8.0,10,6.0,Bank Transfer,Electronics,North America,2025-05-26,0
+TX-50259,40.0,244.98,6.0,0,10.0,PayPal,Sports,Europe,2025-05-26,0
+TX-50260,71.0,60.85,1.0,0,5.0,Bank Transfer,Apparel,North America,2025-05-26,0
+TX-50261,74.0,593.97,9.0,0,2.0,Credit Card,Home & Kitchen,Latin America,2025-05-27,0
+TX-50262,68.0,35.74,4.0,15,1.0,Gift Card,Electronics,Latin America,2025-05-27,0
+TX-50263,54.0,263.93,8.0,0,5.0,Credit Card,Apparel,North America,2025-05-27,0
+TX-50264,32.0,146.21,4.0,0,2.0,Bank Transfer,Home & Kitchen,North America,2025-05-28,0
+TX-50265,45.0,51.45,2.0,0,7.0,Debit Card,Sports,Europe,2025-05-28,0
+TX-50266,65.0,26.05,1.0,5,8.0,PayPal,Beauty,North America,2025-05-28,0
+TX-50267,35.0,112.28,7.0,15,9.0,Bank Transfer,Electronics,Europe,2025-05-29,0
+TX-50268,58.0,239.68,9.0,10,8.0,Bank Transfer,Sports,Latin America,2025-05-29,0
+TX-50269,20.0,25.22,4.0,5,2.0,Debit Card,Beauty,North America,2025-05-29,0
+TX-50270,59.0,344.54,4.0,135,1.0,PayPal,Apparel,Latin America,2025-05-30,0
+TX-50271,69.0,277.64,7.0,10,5.0,PayPal,Apparel,Asia Pacific,2025-05-30,0
+TX-50272,23.0,98.87,1.0,40,10.0,Bank Transfer,Home & Kitchen,Latin America,2025-05-30,1
+TX-50273,70.0,57.34,3.0,10,6.0,Gift Card,Apparel,Asia Pacific,2025-05-31,0
+TX-50274,23.0,69.68,7.0,0,9.0,Credit Card,Electronics,Latin America,2025-05-31,0
+TX-50275,73.0,249.23,2.0,10,9.0,Gift Card,Home & Kitchen,Europe,2025-05-31,1
+TX-50276,45.0,28.9,4.0,5,2.0,Debit Card,Apparel,Europe,2025-06-01,0
+TX-50277,45.0,99.3,7.0,15,2.0,,Beauty,North America,2025-06-01,0
+TX-50278,23.0,355.41,6.0,25,11.0,Debit Card,Apparel,Asia Pacific,2025-06-01,1
+TX-50279,52.0,94.69,1.0,5,10.0,Gift Card,Electronics,Latin America,2025-06-02,1
+TX-50280,30.0,125.6,6.0,10,4.0,Gift Card,Beauty,Asia Pacific,2025-06-02,0
+TX-50281,35.0,88.47,3.0,10,6.0,PayPal,Electronics,Asia Pacific,2025-06-02,0
+TX-50282,24.0,255.95,9.0,0,11.0,Gift Card,Beauty,Europe,2025-06-03,1
+TX-50283,65.0,252.2,5.0,25,7.0,Debit Card,Home & Kitchen,Asia Pacific,2025-06-03,1
+TX-50284,25.0,109.04,6.0,0,1.0,Credit Card,Apparel,Asia Pacific,2025-06-03,0
+TX-50285,51.0,477.74,9.0,0,2.0,Debit Card,Home & Kitchen,Asia Pacific,2025-06-04,0
+TX-50286,50.0,392.33,6.0,5,9.0,Debit Card,Sports,Latin America,2025-06-04,1
+TX-50287,35.0,192.59,6.0,5,11.0,PayPal,Home & Kitchen,Asia Pacific,2025-06-04,0
+TX-50288,24.0,333.48,9.0,0,4.0,Gift Card,Apparel,Latin America,2025-06-05,0
+TX-50289,35.0,361.47,2.0,15,5.0,Gift Card,Beauty,North America,2025-06-05,1
+TX-50290,33.0,130.18,3.0,10,7.0,Bank Transfer,Electronics,Latin America,2025-06-05,0
+TX-50291,38.0,77.56,3.0,25,5.0,Gift Card,Sports,Europe,2025-06-06,0
+TX-50292,46.0,227.06,3.0,25,4.0,Debit Card,Apparel,North America,2025-06-06,0
+TX-50293,56.0,249.17,3.0,15,11.0,Credit Card,Apparel,North America,2025-06-06,1
+TX-50294,69.0,147.72,7.0,0,8.0,Bank Transfer,Apparel,Europe,2025-06-07,0
+TX-50295,62.0,34.81,2.0,5,6.0,PayPal,Home & Kitchen,North America,2025-06-07,0
+TX-50296,65.0,593.0,6.0,10,4.0,PayPal,Sports,North America,2025-06-07,1
+TX-50297,24.0,754.94,9.0,15,5.0,Gift Card,Home & Kitchen,North America,2025-06-08,1
+TX-50298,62.0,270.43,3.0,5,10.0,Gift Card,Apparel,Latin America,2025-06-08,1
+TX-50299,71.0,1033.37,9.0,0,1.0,Gift Card,Beauty,North America,2025-06-08,1
+TX-50300,60.0,140.04,9.0,0,6.0,Gift Card,Home & Kitchen,Europe,2025-06-09,0
+TX-50301,61.0,99.16,9.0,5,9.0,Gift Card,Home & Kitchen,North America,2025-06-09,0
+TX-50302,28.0,653.37,9.0,25,5.0,Credit Card,Beauty,Asia Pacific,2025-06-09,1
+TX-50303,64.0,278.67,4.0,25,6.0,Bank Transfer,Sports,Asia Pacific,2025-06-10,0
+TX-50304,51.0,359.3,9.0,5,1.0,Gift Card,Home & Kitchen,North America,2025-06-10,0
+TX-50305,30.0,298.95,5.0,5,4.0,Debit Card,Beauty,North America,2025-06-10,0
+TX-50306,68.0,144.82,7.0,15,9.0,Debit Card,Apparel,Europe,2025-06-11,0
+TX-50307,27.0,137.79,8.0,5,4.0,Bank Transfer,Apparel,Asia Pacific,2025-06-11,0
+TX-50308,34.0,263.47,8.0,5,4.0,Credit Card,Electronics,Latin America,2025-06-11,0
+TX-50309,60.0,48.02,1.0,0,2.0,Bank Transfer,Electronics,Europe,2025-06-12,0
+TX-50310,32.0,496.5,9.0,5,11.0,Bank Transfer,Beauty,Europe,2025-06-12,1
+TX-50311,71.0,164.25,5.0,15,2.0,Bank Transfer,Sports,Asia Pacific,2025-06-12,0
+TX-50312,23.0,327.38,6.0,5,11.0,Credit Card,Home & Kitchen,Europe,2025-06-13,0
+TX-50313,38.0,421.25,5.0,0,8.0,Gift Card,Beauty,Asia Pacific,2025-06-13,1
+TX-50314,61.0,450.67,9.0,0,8.0,Debit Card,Beauty,Europe,2025-06-13,0
+TX-50315,24.0,201.2,8.0,15,11.0,Bank Transfer,Sports,Latin America,2025-06-14,0
+TX-50316,39.0,590.57,5.0,0,8.0,Debit Card,Electronics,North America,2025-06-14,0
+TX-50317,37.0,62.18,4.0,25,2.0,PayPal,Beauty,Europe,2025-06-14,0
+TX-50318,55.0,123.31,3.0,0,4.0,Gift Card,Home & Kitchen,Europe,2025-06-15,0
+TX-50319,65.0,549.79,4.0,0,1.0,Bank Transfer,Beauty,Europe,2025-06-15,0
+TX-50320,27.0,1016.33,5.0,25,10.0,Gift Card,Beauty,Latin America,2025-06-15,1
+TX-50321,65.0,447.61,4.0,10,1.0,Debit Card,Electronics,North America,2025-06-16,0
+TX-50322,55.0,52.67,2.0,0,5.0,Gift Card,Electronics,North America,2025-06-16,0
+TX-50323,32.0,71.5,7.0,0,5.0,PayPal,Home & Kitchen,Europe,2025-06-16,0
+TX-50324,45.0,229.66,9.0,10,5.0,Credit Card,Sports,Asia Pacific,2025-06-17,0
+TX-50325,27.0,207.92,6.0,15,2.0,Gift Card,Apparel,Asia Pacific,2025-06-17,0
+TX-50326,32.0,78.32,2.0,5,6.0,Gift Card,Home & Kitchen,North America,2025-06-17,0
+TX-50327,46.0,35.18,2.0,0,3.0,Debit Card,Sports,Europe,2025-06-18,0
+TX-50328,,74.79,3.0,0,5.0,Bank Transfer,Electronics,North America,2025-06-18,0
+TX-50329,36.0,126.73,3.0,40,5.0,PayPal,Electronics,Asia Pacific,2025-06-18,0
+TX-50330,58.0,75.81,2.0,15,1.0,PayPal,Sports,Asia Pacific,2025-06-19,0
+TX-50331,66.0,271.48,3.0,15,5.0,PayPal,Electronics,North America,2025-06-19,0
+TX-50332,26.0,436.42,8.0,10,3.0,,Electronics,Latin America,2025-06-19,0
+TX-50333,45.0,442.97,8.0,0,7.0,Credit Card,Apparel,North America,2025-06-20,0
+TX-50334,19.0,174.56,7.0,0,8.0,PayPal,Apparel,Asia Pacific,2025-06-20,0
+TX-50335,31.0,115.51,3.0,15,9.0,Credit Card,Electronics,Latin America,2025-06-20,0
+TX-50336,39.0,73.97,8.0,5,2.0,Credit Card,Beauty,Europe,2025-06-21,0
+TX-50337,43.0,54.62,2.0,0,5.0,Debit Card,Sports,Europe,2025-06-21,0
+TX-50338,35.0,106.81,9.0,15,8.0,PayPal,Electronics,Europe,2025-06-21,0
+TX-50339,31.0,322.98,8.0,5,10.0,PayPal,Sports,Latin America,2025-06-22,0
+TX-50340,25.0,430.18,8.0,10,5.0,Gift Card,Home & Kitchen,Asia Pacific,2025-06-22,1
+TX-50341,58.0,39.83,1.0,0,4.0,Gift Card,Sports,Latin America,2025-06-22,0
+TX-50342,58.0,638.94,6.0,10,10.0,Gift Card,Sports,Europe,2025-06-23,1
+TX-50343,73.0,90.57,4.0,0,7.0,Bank Transfer,Sports,Asia Pacific,2025-06-23,0
+TX-50344,35.0,238.6,7.0,5,9.0,PayPal,Sports,North America,2025-06-23,0
+TX-50345,53.0,74.03,3.0,5,2.0,,Sports,North America,2025-06-24,0
+TX-50346,23.0,232.57,8.0,10,2.0,PayPal,Apparel,Latin America,2025-06-24,0
+TX-50347,32.0,277.52,3.0,15,6.0,Bank Transfer,Sports,Asia Pacific,2025-06-24,0
+TX-50348,42.0,27.58,2.0,15,7.0,Bank Transfer,Apparel,Europe,2025-06-25,0
+TX-50349,64.0,817.02,7.0,0,9.0,Credit Card,Electronics,Asia Pacific,2025-06-25,1
+TX-50350,73.0,285.22,3.0,40,8.0,Credit Card,Electronics,North America,2025-06-25,1
+TX-50351,39.0,221.23,4.0,25,4.0,PayPal,Beauty,North America,2025-06-26,0
+TX-50352,66.0,171.33,6.0,0,3.0,Debit Card,Electronics,Latin America,2025-06-26,0
+TX-50353,23.0,173.15,4.0,10,4.0,Gift Card,Home & Kitchen,Europe,2025-06-26,0
+TX-50354,35.0,137.91,5.0,0,3.0,PayPal,Electronics,Asia Pacific,2025-06-27,0
+TX-50355,27.0,720.01,7.0,25,1.0,,Electronics,Asia Pacific,2025-06-27,1
+TX-50356,50.0,148.7,9.0,5,7.0,Gift Card,Beauty,North America,2025-06-27,0
+TX-50357,39.0,73.51,4.0,5,5.0,Debit Card,Sports,Asia Pacific,2025-06-28,0
+TX-50358,31.0,112.59,3.0,10,6.0,Bank Transfer,Apparel,North America,2025-06-28,0
+TX-50359,65.0,25.12,4.0,0,9.0,Credit Card,Beauty,Europe,2025-06-28,0
+TX-50360,66.0,102.69,1.0,0,1.0,Bank Transfer,Beauty,Asia Pacific,2025-06-29,0
+TX-50361,31.0,203.93,7.0,0,7.0,Debit Card,Home & Kitchen,Asia Pacific,2025-06-29,0
+TX-50362,34.0,186.92,3.0,0,,Debit Card,Sports,Latin America,2025-06-29,0
+TX-50363,62.0,289.68,7.0,0,9.0,PayPal,Electronics,Latin America,2025-06-30,0
+TX-50364,,21.13,2.0,40,8.0,Gift Card,Beauty,Latin America,2025-06-30,1
+TX-50365,23.0,37.69,1.0,5,6.0,PayPal,Apparel,Europe,2025-06-30,0
+TX-50366,46.0,196.6,4.0,5,9.0,Bank Transfer,Electronics,Europe,2025-07-01,0
+TX-50367,,94.9,6.0,10,11.0,Debit Card,Sports,Europe,2025-07-01,0
+TX-50368,70.0,17.92,1.0,0,9.0,Bank Transfer,Sports,Europe,2025-07-01,0
+TX-50369,59.0,17.37,1.0,15,5.0,Gift Card,Home & Kitchen,Asia Pacific,2025-07-02,0
+TX-50370,28.0,378.52,6.0,15,3.0,Gift Card,Apparel,Asia Pacific,2025-07-02,0
+TX-50371,23.0,105.56,7.0,0,4.0,PayPal,Electronics,Europe,2025-07-02,0
+TX-50372,68.0,76.85,4.0,15,4.0,Credit Card,Electronics,Asia Pacific,2025-07-03,0
+TX-50373,21.0,205.92,6.0,0,10.0,PayPal,Electronics,Latin America,2025-07-03,0
+TX-50374,31.0,118.97,3.0,0,1.0,Gift Card,Beauty,North America,2025-07-03,0
+TX-50375,33.0,142.83,6.0,0,2.0,PayPal,Home & Kitchen,Asia Pacific,2025-07-04,0
+TX-50376,46.0,875.37,8.0,0,11.0,Debit Card,Beauty,Europe,2025-07-04,1
+TX-50377,29.0,1017.67,9.0,15,5.0,Gift Card,Beauty,Europe,2025-07-04,1
+TX-50378,69.0,134.24,9.0,15,5.0,Bank Transfer,Electronics,Europe,2025-07-05,0
+TX-50379,55.0,386.33,3.0,10,11.0,Debit Card,Electronics,North America,2025-07-05,0
+TX-50380,36.0,352.96,7.0,0,6.0,Gift Card,Home & Kitchen,North America,2025-07-05,1
+TX-50381,45.0,115.95,2.0,40,11.0,Gift Card,Sports,Europe,2025-07-06,1
+TX-50382,27.0,62.98,1.0,0,7.0,Bank Transfer,Apparel,North America,2025-07-06,0
+TX-50383,51.0,54.87,4.0,25,5.0,,Apparel,North America,2025-07-06,0
+TX-50384,67.0,74.35,5.0,15,1.0,Credit Card,Sports,Latin America,2025-07-07,0
+TX-50385,34.0,101.74,2.0,10,5.0,PayPal,Sports,Latin America,2025-07-07,0
+TX-50386,47.0,152.64,7.0,40,8.0,Bank Transfer,Beauty,Europe,2025-07-07,1
+TX-50387,73.0,2290.63,9.0,0,10.0,,Beauty,North America,2025-07-08,1
+TX-50388,44.0,132.34,5.0,25,6.0,PayPal,Home & Kitchen,Europe,2025-07-08,0
+TX-50389,24.0,493.23,7.0,5,5.0,Gift Card,Beauty,North America,2025-07-08,1
+TX-50390,38.0,36.58,2.0,15,3.0,PayPal,Sports,North America,2025-07-09,0
+TX-50391,,1162.91,7.0,0,1.0,Debit Card,Apparel,Asia Pacific,2025-07-09,1
+TX-50392,21.0,545.65,4.0,15,2.0,Debit Card,Apparel,North America,2025-07-09,0
+TX-50393,48.0,88.58,7.0,15,3.0,Credit Card,Sports,Europe,2025-07-10,0
+TX-50394,43.0,421.02,9.0,0,4.0,Bank Transfer,Electronics,Latin America,2025-07-10,0
+TX-50395,74.0,310.71,8.0,0,11.0,PayPal,Electronics,Latin America,2025-07-10,0
+TX-50396,63.0,108.56,1.0,15,,Gift Card,Home & Kitchen,Asia Pacific,2025-07-11,0
+TX-50397,72.0,59.85,9.0,10,10.0,Debit Card,Home & Kitchen,Latin America,2025-07-11,0
+TX-50398,23.0,28.82,1.0,0,7.0,Credit Card,Apparel,Latin America,2025-07-11,0
+TX-50399,45.0,268.84,4.0,10,10.0,PayPal,Apparel,North America,2025-07-12,0
+TX-50400,56.0,194.55,7.0,5,8.0,PayPal,Home & Kitchen,Latin America,2025-07-12,0
+TX-50401,44.0,14800.0,48.0,0,29.0,PayPal,Electronics,Europe,2025-07-12,0
+TX-50402,41.0,98.99,8.0,0,10.0,Gift Card,Home & Kitchen,Latin America,2025-07-13,0
+TX-50403,38.0,44.79,1.0,15,4.0,Bank Transfer,Apparel,North America,2025-07-13,0
+TX-50404,19.0,178.45,6.0,0,5.0,Debit Card,Home & Kitchen,Asia Pacific,2025-07-13,0
+TX-50405,28.0,48.95,4.0,5,8.0,Debit Card,Beauty,Europe,2025-07-14,0
+TX-50406,73.0,339.24,9.0,5,11.0,Bank Transfer,Apparel,North America,2025-07-14,1
+TX-50407,57.0,20.61,1.0,5,11.0,Debit Card,Sports,Latin America,2025-07-14,0
+TX-50408,24.0,207.68,5.0,0,3.0,Gift Card,Apparel,Asia Pacific,2025-07-15,0
+TX-50409,68.0,57.19,1.0,0,7.0,PayPal,Sports,North America,2025-07-15,0
+TX-50410,62.0,445.99,6.0,0,11.0,Gift Card,Beauty,North America,2025-07-15,1
+TX-50411,45.0,220.46,5.0,40,4.0,Debit Card,Apparel,Europe,2025-07-16,0
+TX-50412,,66.87,4.0,15,10.0,Gift Card,Home & Kitchen,Europe,2025-07-16,1
+TX-50413,,176.69,6.0,0,4.0,,Apparel,Asia Pacific,2025-07-16,0
+TX-50414,59.0,210.58,8.0,0,10.0,Debit Card,Beauty,Latin America,2025-07-17,0
+TX-50415,32.0,212.25,3.0,5,4.0,Debit Card,Home & Kitchen,Asia Pacific,2025-07-17,0
+TX-50416,30.0,20.77,1.0,15,1.0,Bank Transfer,Electronics,Latin America,2025-07-17,0
+TX-50417,33.0,808.52,8.0,5,11.0,PayPal,Electronics,Latin America,2025-07-18,1
+TX-50418,30.0,134.27,4.0,0,10.0,Gift Card,Apparel,Latin America,2025-07-18,1
+TX-50419,72.0,330.59,6.0,25,1.0,PayPal,Electronics,Latin America,2025-07-18,0
+TX-50420,41.0,99.95,4.0,0,9.0,Gift Card,Electronics,North America,2025-07-19,0
+TX-50421,70.0,739.79,9.0,15,9.0,Credit Card,Home & Kitchen,Europe,2025-07-19,1
+TX-50422,30.0,22.61,1.0,40,7.0,Credit Card,Beauty,Asia Pacific,2025-07-19,0
+TX-50423,47.0,993.34,9.0,15,6.0,Gift Card,Apparel,Asia Pacific,2025-07-20,1
+TX-50424,66.0,233.12,5.0,15,6.0,Debit Card,Beauty,Europe,2025-07-20,0
+TX-50425,49.0,181.43,3.0,5,4.0,Gift Card,Home & Kitchen,Europe,2025-07-20,0
+TX-50426,27.0,363.03,7.0,5,,Bank Transfer,Sports,North America,2025-07-21,0
+TX-50427,38.0,117.3,6.0,5,3.0,Bank Transfer,Electronics,North America,2025-07-21,0
+TX-50428,73.0,187.23,2.0,0,5.0,Gift Card,Sports,Asia Pacific,2025-07-21,0
+TX-50429,20.0,92.83,8.0,0,11.0,Gift Card,Sports,Asia Pacific,2025-07-22,0
+TX-50430,33.0,334.64,9.0,10,9.0,Gift Card,Apparel,Asia Pacific,2025-07-22,1
+TX-50431,39.0,181.74,3.0,0,,PayPal,Home & Kitchen,Latin America,2025-07-22,0
+TX-50432,31.0,143.82,2.0,5,1.0,Gift Card,Home & Kitchen,Asia Pacific,2025-07-23,0
+TX-50433,74.0,176.55,8.0,40,11.0,Gift Card,Beauty,Asia Pacific,2025-07-23,1
+TX-50434,55.0,220.03,9.0,25,1.0,Credit Card,Home & Kitchen,North America,2025-07-23,0
+TX-50435,47.0,235.18,8.0,25,6.0,Gift Card,Home & Kitchen,Asia Pacific,2025-07-24,1
+TX-50436,29.0,16.77,1.0,5,1.0,Debit Card,Sports,Europe,2025-07-24,0
+TX-50437,64.0,259.91,9.0,0,11.0,Credit Card,Beauty,Europe,2025-07-24,0
+TX-50438,26.0,90.86,5.0,5,11.0,Gift Card,Electronics,North America,2025-07-25,0
+TX-50439,28.0,433.73,9.0,5,7.0,Bank Transfer,Sports,Europe,2025-07-25,0
+TX-50440,43.0,29.72,1.0,5,6.0,PayPal,Home & Kitchen,Europe,2025-07-25,0
+TX-50441,60.0,115.05,6.0,0,4.0,Credit Card,Sports,Europe,2025-07-26,0
+TX-50442,64.0,60.34,3.0,0,3.0,Credit Card,Apparel,Asia Pacific,2025-07-26,0
+TX-50443,52.0,75.49,2.0,0,9.0,PayPal,Beauty,Asia Pacific,2025-07-26,0
+TX-50444,46.0,152.1,8.0,10,1.0,Debit Card,Beauty,Asia Pacific,2025-07-27,0
+TX-50445,74.0,38.19,3.0,10,4.0,Debit Card,Sports,Asia Pacific,2025-07-27,0
+TX-50446,31.0,93.75,6.0,0,6.0,Credit Card,Beauty,North America,2025-07-27,0
+TX-50447,36.0,319.41,8.0,5,10.0,Credit Card,Electronics,Latin America,2025-07-28,0
+TX-50448,67.0,85.56,9.0,0,5.0,Credit Card,Home & Kitchen,Europe,2025-07-28,0
+TX-50449,45.0,36.03,1.0,15,8.0,PayPal,Electronics,Asia Pacific,2025-07-28,0
+TX-50450,63.0,303.39,5.0,0,5.0,Bank Transfer,Electronics,Europe,2025-07-29,0
+TX-50451,34.0,65.15,3.0,25,4.0,Gift Card,Sports,Asia Pacific,2025-07-29,0
+TX-50452,46.0,27.13,1.0,0,11.0,Gift Card,Beauty,Asia Pacific,2025-07-29,0
+TX-50453,60.0,47.02,4.0,0,7.0,Debit Card,Sports,Europe,2025-07-30,0
+TX-50454,60.0,16.72,1.0,15,9.0,Debit Card,Home & Kitchen,Latin America,2025-07-30,0
+TX-50455,22.0,66.94,3.0,5,5.0,Credit Card,Home & Kitchen,Europe,2025-07-30,0
+TX-50456,71.0,211.91,5.0,10,1.0,Debit Card,Electronics,Europe,2025-07-31,0
+TX-50457,59.0,152.3,6.0,10,1.0,Gift Card,Electronics,Europe,2025-07-31,0
+TX-50458,36.0,135.17,9.0,15,6.0,Bank Transfer,Apparel,Asia Pacific,2025-07-31,0
+TX-50459,65.0,45.34,2.0,10,11.0,Bank Transfer,Electronics,Asia Pacific,2025-08-01,0
+TX-50460,34.0,126.98,9.0,25,11.0,Gift Card,Sports,Asia Pacific,2025-08-01,1
+TX-50461,32.0,226.68,2.0,0,2.0,Debit Card,Apparel,North America,2025-08-01,0
+TX-50462,33.0,149.51,7.0,5,2.0,Debit Card,Electronics,Asia Pacific,2025-08-02,0
+TX-50463,39.0,788.19,8.0,0,6.0,Credit Card,Electronics,North America,2025-08-02,1
+TX-50464,19.0,10.87,1.0,0,11.0,Bank Transfer,Apparel,North America,2025-08-02,0
+TX-50465,38.0,101.08,6.0,0,9.0,PayPal,Sports,Latin America,2025-08-03,0
+TX-50466,62.0,185.37,2.0,0,3.0,Debit Card,Home & Kitchen,Asia Pacific,2025-08-03,0
+TX-50467,68.0,248.72,9.0,0,9.0,Bank Transfer,Beauty,Europe,2025-08-03,0
+TX-50468,61.0,919.09,6.0,25,9.0,PayPal,Apparel,Latin America,2025-08-04,1
+TX-50469,27.0,482.66,8.0,15,4.0,PayPal,Sports,Europe,2025-08-04,0
+TX-50470,43.0,544.8,6.0,5,1.0,Gift Card,Sports,Latin America,2025-08-04,1
+TX-50471,70.0,45.22,4.0,15,8.0,Credit Card,Home & Kitchen,Asia Pacific,2025-08-05,0
+TX-50472,66.0,350.58,9.0,15,1.0,Credit Card,Apparel,Asia Pacific,2025-08-05,0
+TX-50473,,133.48,5.0,0,3.0,Gift Card,Beauty,North America,2025-08-05,0
+TX-50474,26.0,531.46,5.0,5,1.0,Debit Card,Electronics,North America,2025-08-06,0
+TX-50475,21.0,24.85,1.0,5,6.0,PayPal,Apparel,Latin America,2025-08-06,0
+TX-50476,72.0,103.22,3.0,15,3.0,PayPal,Home & Kitchen,Asia Pacific,2025-08-06,0
+TX-50477,64.0,19.17,1.0,0,4.0,Bank Transfer,Sports,Asia Pacific,2025-08-07,0
+TX-50478,60.0,20.99,2.0,0,6.0,PayPal,Beauty,Europe,2025-08-07,0
+TX-50479,22.0,51.51,1.0,0,8.0,Gift Card,Electronics,North America,2025-08-07,0
+TX-50480,21.0,181.81,7.0,40,9.0,Credit Card,Home & Kitchen,Latin America,2025-08-08,1
+TX-50481,50.0,85.23,2.0,0,3.0,Bank Transfer,Sports,Latin America,2025-08-08,0
+TX-50482,28.0,149.44,9.0,0,8.0,Debit Card,Home & Kitchen,Asia Pacific,2025-08-08,0
+TX-50483,47.0,126.67,4.0,10,8.0,Gift Card,Beauty,North America,2025-08-09,0
+TX-50484,24.0,126.34,7.0,0,1.0,Credit Card,Home & Kitchen,Europe,2025-08-09,0
+TX-50485,68.0,22.77,1.0,10,7.0,PayPal,Apparel,Latin America,2025-08-09,0
+TX-50486,56.0,73.64,2.0,10,2.0,Bank Transfer,Beauty,Latin America,2025-08-10,0
+TX-50487,56.0,179.01,8.0,0,4.0,Debit Card,Electronics,North America,2025-08-10,0
+TX-50488,62.0,290.54,6.0,0,2.0,Bank Transfer,Sports,Europe,2025-08-10,0
+TX-50489,73.0,57.7,4.0,0,3.0,Debit Card,Sports,Europe,2025-08-11,0
+TX-50490,63.0,219.36,9.0,0,5.0,Gift Card,Home & Kitchen,Latin America,2025-08-11,0
+TX-50491,57.0,660.81,8.0,0,10.0,Bank Transfer,Home & Kitchen,Latin America,2025-08-11,0
+TX-50492,31.0,97.28,5.0,0,5.0,PayPal,Sports,Europe,2025-08-12,0
+TX-50493,37.0,18.47,2.0,5,10.0,Debit Card,Beauty,North America,2025-08-12,0
+TX-50494,40.0,78.89,1.0,0,7.0,,Electronics,North America,2025-08-12,0
+TX-50495,71.0,235.73,8.0,0,11.0,Bank Transfer,Home & Kitchen,Latin America,2025-08-13,0
+TX-50496,57.0,47.04,3.0,5,6.0,Gift Card,Home & Kitchen,North America,2025-08-13,0
+TX-50497,23.0,57.04,4.0,0,8.0,Debit Card,Electronics,North America,2025-08-13,0
+TX-50498,55.0,289.25,6.0,15,3.0,Debit Card,Home & Kitchen,Latin America,2025-08-14,0
+TX-50499,57.0,57.64,4.0,0,10.0,Bank Transfer,Home & Kitchen,Europe,2025-08-14,0
+TX-50500,70.0,19.35,2.0,40,7.0,Debit Card,Beauty,Asia Pacific,2025-08-14,1
+TX-50501,25.0,302.11,6.0,25,2.0,Gift Card,Beauty,Europe,2025-08-15,1
+TX-50502,23.0,151.68,4.0,0,8.0,Bank Transfer,Home & Kitchen,Europe,2025-08-15,0
+TX-50503,29.0,344.9,7.0,0,4.0,PayPal,Home & Kitchen,Europe,2025-08-15,0
+TX-50504,56.0,197.39,9.0,0,8.0,Credit Card,Sports,North America,2025-08-16,0
+TX-50505,40.0,299.23,7.0,5,9.0,Bank Transfer,Apparel,Asia Pacific,2025-08-16,0
+TX-50506,51.0,32.48,2.0,0,5.0,Credit Card,Sports,North America,2025-08-16,0
+TX-50507,46.0,175.06,7.0,5,2.0,Debit Card,Beauty,Latin America,2025-08-17,0
+TX-50508,62.0,147.54,4.0,0,5.0,Credit Card,Sports,Asia Pacific,2025-08-17,0
+TX-50509,22.0,233.31,6.0,15,8.0,Debit Card,Beauty,North America,2025-08-17,0
+TX-50510,68.0,433.27,6.0,0,10.0,Gift Card,Home & Kitchen,North America,2025-08-18,1
+TX-50511,41.0,408.59,7.0,10,3.0,Bank Transfer,Electronics,North America,2025-08-18,0
+TX-50512,59.0,35.41,2.0,10,4.0,Credit Card,Electronics,Asia Pacific,2025-08-18,0
+TX-50513,49.0,68.83,3.0,0,10.0,Credit Card,Beauty,Asia Pacific,2025-08-19,0
+TX-50514,73.0,459.34,8.0,0,1.0,Bank Transfer,Home & Kitchen,Latin America,2025-08-19,0
+TX-50515,34.0,780.13,9.0,0,8.0,Bank Transfer,Electronics,North America,2025-08-19,1
+TX-50516,63.0,101.42,2.0,5,7.0,,Apparel,Latin America,2025-08-20,0
+TX-50517,41.0,81.15,3.0,15,7.0,Gift Card,Electronics,North America,2025-08-20,0
+TX-50518,72.0,257.57,6.0,10,1.0,Gift Card,Apparel,Asia Pacific,2025-08-20,0
+TX-50519,62.0,495.06,6.0,0,10.0,Bank Transfer,Home & Kitchen,Asia Pacific,2025-08-21,0
+TX-50520,49.0,95.39,1.0,5,2.0,,Home & Kitchen,North America,2025-08-21,0
+TX-50521,,24.64,1.0,0,3.0,Gift Card,Electronics,Latin America,2025-08-21,0
+TX-50522,27.0,167.34,9.0,10,2.0,Debit Card,Beauty,Europe,2025-08-22,0
+TX-50523,36.0,152.96,4.0,40,10.0,Gift Card,Electronics,North America,2025-08-22,1
+TX-50524,70.0,119.96,5.0,25,7.0,Bank Transfer,Home & Kitchen,Latin America,2025-08-22,0
+TX-50525,34.0,147.4,4.0,15,5.0,Debit Card,Home & Kitchen,Asia Pacific,2025-08-23,0
+TX-50526,73.0,59.51,3.0,5,7.0,Gift Card,Sports,Europe,2025-08-23,0
+TX-50527,32.0,138.83,3.0,5,9.0,PayPal,Beauty,North America,2025-08-23,0
+TX-50528,26.0,105.84,2.0,25,4.0,Credit Card,Beauty,Latin America,2025-08-24,0
+TX-50529,21.0,103.65,1.0,0,2.0,Debit Card,Home & Kitchen,North America,2025-08-24,0
+TX-50530,38.0,89.64,1.0,0,8.0,Bank Transfer,Sports,Latin America,2025-08-24,0
+TX-50531,72.0,86.52,2.0,10,7.0,Debit Card,Electronics,North America,2025-08-25,0
+TX-50532,57.0,59.42,3.0,0,8.0,Bank Transfer,Beauty,Europe,2025-08-25,0
+TX-50533,47.0,604.74,9.0,0,10.0,Debit Card,Sports,North America,2025-08-25,0
+TX-50534,25.0,187.34,8.0,0,3.0,Bank Transfer,Home & Kitchen,North America,2025-08-26,0
+TX-50535,37.0,94.83,7.0,0,10.0,Bank Transfer,Sports,Latin America,2025-08-26,0
+TX-50536,24.0,88.98,3.0,10,10.0,Gift Card,Home & Kitchen,Asia Pacific,2025-08-26,0
+TX-50537,68.0,70.82,5.0,15,4.0,PayPal,Apparel,Latin America,2025-08-27,0
+TX-50538,32.0,1192.47,9.0,15,3.0,PayPal,Electronics,Latin America,2025-08-27,1
+TX-50539,20.0,605.8,8.0,25,6.0,PayPal,Electronics,North America,2025-08-27,1
+TX-50540,37.0,816.67,9.0,0,9.0,Gift Card,Electronics,North America,2025-08-28,1
+TX-50541,24.0,102.49,4.0,5,6.0,Debit Card,Home & Kitchen,North America,2025-08-28,0
+TX-50542,63.0,189.32,6.0,10,2.0,Credit Card,Beauty,Asia Pacific,2025-08-28,0
+TX-50543,20.0,355.58,9.0,5,10.0,Credit Card,Apparel,Asia Pacific,2025-08-29,1
+TX-50544,59.0,51.23,2.0,10,7.0,Debit Card,Beauty,Asia Pacific,2025-08-29,0
+TX-50545,20.0,139.31,4.0,25,6.0,Credit Card,Apparel,Europe,2025-08-29,0
+TX-50546,70.0,183.39,4.0,0,1.0,Bank Transfer,Home & Kitchen,North America,2025-08-30,0
+TX-50547,19.0,103.7,5.0,0,6.0,PayPal,Home & Kitchen,Asia Pacific,2025-08-30,0
+TX-50548,60.0,229.93,7.0,0,2.0,Bank Transfer,Electronics,Asia Pacific,2025-08-30,0
+TX-50549,53.0,165.27,2.0,0,11.0,,Beauty,Asia Pacific,2025-08-31,0
+TX-50550,30.0,152.75,4.0,0,2.0,Credit Card,Electronics,North America,2025-08-31,0
+TX-50551,59.0,39.8,4.0,0,4.0,Bank Transfer,Beauty,Europe,2025-08-31,0
+TX-50552,34.0,107.49,6.0,15,3.0,Gift Card,Home & Kitchen,North America,2025-09-01,1
+TX-50553,38.0,126.59,6.0,10,8.0,Gift Card,Beauty,Latin America,2025-09-01,1
+TX-50554,39.0,174.25,7.0,5,4.0,Debit Card,Apparel,Latin America,2025-09-01,0
+TX-50555,70.0,157.32,4.0,10,10.0,Debit Card,Sports,Asia Pacific,2025-09-02,0
+TX-50556,73.0,36.75,2.0,40,5.0,Bank Transfer,Home & Kitchen,North America,2025-09-02,0
+TX-50557,61.0,716.12,7.0,15,9.0,Credit Card,Home & Kitchen,Asia Pacific,2025-09-02,1
+TX-50558,23.0,89.04,3.0,5,6.0,Gift Card,Home & Kitchen,North America,2025-09-03,0
+TX-50559,74.0,389.35,8.0,10,2.0,Debit Card,Sports,North America,2025-09-03,0
+TX-50560,36.0,112.38,6.0,5,8.0,Credit Card,Beauty,Europe,2025-09-03,0
+TX-50561,62.0,48.72,6.0,0,11.0,PayPal,Electronics,North America,2025-09-04,0
+TX-50562,67.0,240.4,5.0,15,6.0,Debit Card,Electronics,Latin America,2025-09-04,0
+TX-50563,48.0,121.03,2.0,0,,Debit Card,Sports,Latin America,2025-09-04,0
+TX-50564,68.0,346.45,5.0,0,3.0,Bank Transfer,Home & Kitchen,Latin America,2025-09-05,0
+TX-50565,22.0,193.24,6.0,5,6.0,Gift Card,Electronics,Latin America,2025-09-05,0
+TX-50566,41.0,79.08,2.0,40,9.0,Gift Card,Home & Kitchen,Latin America,2025-09-05,1
+TX-50567,25.0,155.33,8.0,0,9.0,Gift Card,Electronics,Latin America,2025-09-06,0
+TX-50568,56.0,102.59,9.0,25,6.0,Credit Card,Apparel,Europe,2025-09-06,0
+TX-50569,37.0,219.67,6.0,5,2.0,Bank Transfer,Sports,Asia Pacific,2025-09-06,0
+TX-50570,63.0,49.44,1.0,0,1.0,Credit Card,Electronics,North America,2025-09-07,0
+TX-50571,,48.34,1.0,0,3.0,Bank Transfer,Sports,Latin America,2025-09-07,0
+TX-50572,49.0,443.27,7.0,10,9.0,Gift Card,Beauty,Europe,2025-09-07,1
+TX-50573,54.0,276.59,4.0,40,11.0,Credit Card,Home & Kitchen,Asia Pacific,2025-09-08,1
+TX-50574,64.0,183.27,3.0,15,8.0,PayPal,Beauty,North America,2025-09-08,0
+TX-50575,22.0,357.51,6.0,25,5.0,Credit Card,Apparel,North America,2025-09-08,1
+TX-50576,27.0,293.13,7.0,25,8.0,Bank Transfer,Electronics,North America,2025-09-09,0
+TX-50577,,23.65,1.0,0,8.0,PayPal,Beauty,Europe,2025-09-09,0
+TX-50578,21.0,26.38,3.0,0,10.0,Bank Transfer,Sports,North America,2025-09-09,0
+TX-50579,,203.85,5.0,0,9.0,PayPal,Electronics,Europe,2025-09-10,0
+TX-50580,19.0,742.08,8.0,0,7.0,Gift Card,Home & Kitchen,Asia Pacific,2025-09-10,1
+TX-50581,40.0,349.01,7.0,15,6.0,Gift Card,Electronics,Latin America,2025-09-10,0
+TX-50582,61.0,842.6,6.0,0,1.0,Credit Card,Sports,Europe,2025-09-11,0
+TX-50583,23.0,297.23,5.0,5,11.0,Credit Card,Home & Kitchen,Europe,2025-09-11,0
+TX-50584,35.0,82.36,9.0,0,10.0,PayPal,Electronics,North America,2025-09-11,0
+TX-50585,,322.32,4.0,5,9.0,Gift Card,Apparel,North America,2025-09-12,1
+TX-50586,56.0,143.83,7.0,10,11.0,Gift Card,Sports,Asia Pacific,2025-09-12,1
+TX-50587,61.0,332.12,9.0,0,9.0,Credit Card,Sports,Europe,2025-09-12,0
+TX-50588,71.0,268.08,9.0,10,6.0,Debit Card,Beauty,Asia Pacific,2025-09-13,0
+TX-50589,36.0,348.84,9.0,10,6.0,Bank Transfer,Beauty,Latin America,2025-09-13,0
+TX-50590,28.0,502.23,4.0,10,5.0,Credit Card,Beauty,Latin America,2025-09-13,1
+TX-50591,40.0,373.9,4.0,10,2.0,Bank Transfer,Electronics,North America,2025-09-14,0
+TX-50592,68.0,109.86,7.0,0,5.0,PayPal,Apparel,North America,2025-09-14,0
+TX-50593,57.0,55.39,1.0,15,9.0,Gift Card,Sports,Asia Pacific,2025-09-14,0
+TX-50594,19.0,176.63,7.0,25,6.0,Debit Card,Sports,North America,2025-09-15,1
+TX-50595,26.0,202.91,2.0,0,2.0,Debit Card,Sports,Latin America,2025-09-15,0
+TX-50596,35.0,255.24,2.0,0,5.0,Gift Card,Sports,Europe,2025-09-15,0
+TX-50597,53.0,228.5,7.0,10,10.0,Credit Card,Beauty,Latin America,2025-09-16,0
+TX-50598,38.0,608.02,7.0,15,5.0,Bank Transfer,Home & Kitchen,Latin America,2025-09-16,0
+TX-50599,38.0,752.3,8.0,0,10.0,Gift Card,Apparel,Asia Pacific,2025-09-16,1
+TX-50600,53.0,382.62,5.0,10,,Debit Card,Beauty,Europe,2025-09-17,0
+TX-50601,58.0,299.23,3.0,0,2.0,PayPal,Sports,Europe,2025-09-17,0
+TX-50602,65.0,382.4,9.0,0,1.0,Debit Card,Sports,North America,2025-09-17,0
+TX-50603,54.0,540.84,9.0,5,4.0,Debit Card,Electronics,Europe,2025-09-18,0
+TX-50604,45.0,228.27,5.0,0,7.0,PayPal,Apparel,Europe,2025-09-18,0
+TX-50010,39.0,181.49,8.0,0,1.0,Gift Card,Sports,North America,2025-03-04,0
+TX-50011,70.0,117.76,3.0,5,3.0,Bank Transfer,Electronics,Latin America,2025-03-04,0
+TX-50012,62.0,1869.5,5.0,40,7.0,Credit Card,Sports,North America,2025-03-05,1
+TX-50013,67.0,378.76,7.0,10,8.0,PayPal,Home & Kitchen,North America,2025-03-05,0
+TX-50014,26.0,81.97,3.0,15,9.0,Gift Card,Apparel,Latin America,2025-03-05,0
+TX-50015,39.0,80.41,-3.0,10,10.0,Bank Transfer,Beauty,Europe,2025-03-06,0
+TX-50016,23.0,258.41,5.0,40,6.0,PayPal,Electronics,North America,2025-03-06,1
+TX-50017,73.0,126.93,4.0,0,9.0,Debit Card,Apparel,Latin America,2025-03-06,0
+TX-50018,56.0,122.38,7.0,25,10.0,PayPal,Electronics,North America,2025-03-07,0
+TX-50019,31.0,170.1,5.0,0,2.0,Bank Transfer,Home & Kitchen,Latin America,2025-03-07,0
+TX-50020,64.0,139.96,5.0,0,2.0,Debit Card,Beauty,Asia Pacific,2025-03-07,0
+TX-50021,64.0,197.53,5.0,0,10.0,Gift Card,Apparel,North America,2025-03-08,1
+TX-50022,36.0,49.85,1.0,0,4.0,Debit Card,Home & Kitchen,Asia Pacific,2025-03-08,0
+TX-50023,57.0,140.0,3.0,15,8.0,Credit Card,Home & Kitchen,Latin America,2025-03-08,0
+TX-50024,24.0,19.75,1.0,10,9.0,Gift Card,Electronics,Europe,2025-03-09,0

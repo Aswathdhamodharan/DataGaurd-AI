@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+storage/uploads/*
+storage/processed/*
+storage/models/*
+storage/reports/*
+storage/*.db*
+!storage/**/.gitkeep
